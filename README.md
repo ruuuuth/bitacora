@@ -1,2 +1,1 @@
-# \#camino a qa
-
+# bitácora; camino a Qa
