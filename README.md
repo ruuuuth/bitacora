@@ -1,1 +1,1 @@
-# bitacora
+# bitacora de aprendizaje
